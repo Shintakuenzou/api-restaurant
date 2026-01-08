@@ -1,9 +1,15 @@
 import { Router } from "express";
 import { productsRoutes } from "./products-routes";
+import { tablesRoutes } from "./talbes-routes";
+import { tablesSessionsRoutes } from "./tables-sessions-routes";
+import { ordersRoutes } from "./order-routes";
 
 // Responsavel por agregar todas as rotas da aplicação
 const routes = Router();
 
 routes.use("/products", productsRoutes);
+routes.use("/tables", tablesRoutes);
+routes.use("/tables-sessions", tablesSessionsRoutes);
+routes.use("/orders", ordersRoutes);
 
 export { routes };
